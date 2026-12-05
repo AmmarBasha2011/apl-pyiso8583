@@ -1,0 +1,20 @@
+{
+  "name": "pyiso8583",
+  "package": "pyiso8583",
+  "version": "1.0.0",
+  "title": "مكتبة pyiso8583 — مكتبة iso8583 للغة APL للغة APL",
+  "description": "مكتبة iso8583 للغة APL. كلمات عربية للغة APL تلف حزمة iso8583.",
+  "entry": "pyiso8583_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyiso8583"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyiso8583"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyiso8583"
+}
